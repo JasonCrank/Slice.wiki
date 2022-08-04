@@ -20,27 +20,13 @@ Welcome to the Slice wiki!
 -   [API](https://github.com/JasonCrank/Slice/wiki/api)
 -   [Custom Requests](https://github.com/JasonCrank/Slice/wiki/custom)
 
-## [](https://github.com/ccxt/ccxt/wiki#websocket-support)WebSocket Support
+## [](https://github.com/JasonCrank/Slice/wiki/ads)Ad Formats
 
--   [CCXT Pro](https://github.com/ccxt/ccxt/wiki/ccxt.pro)
+-   [Banner](https://github.com/JasonCrank/Slice/wiki/ads#banner)
+-   [Native](https://github.com/JasonCrank/Slice/wiki/ads#native)
+-   [Push](https://github.com/JasonCrank/Slice/wiki/ads#push)
 
-## [](https://github.com/ccxt/ccxt/wiki#troubleshooting)Troubleshooting
+## [](https://github.com/JasonCrank/Slice/wiki/placements)Placements
 
--   [Frequently Asked Questions](https://github.com/ccxt/ccxt/wiki/FAQ)
--   [Overriding The Nonce](https://github.com/ccxt/ccxt/wiki/Manual#overriding-the-nonce)
--   [Error Handling](https://github.com/ccxt/ccxt/wiki/Manual#error-handling)
--   [Troubleshooting](https://github.com/ccxt/ccxt/wiki/Manual#troubleshooting)
--   [How To Submit An Issue](https://github.com/ccxt/ccxt/blob/master/CONTRIBUTING.md#how-to-submit-an-issue)
-
-## [](https://github.com/ccxt/ccxt/wiki#examples)Examples
-
--   [Usage Examples](https://github.com/ccxt/ccxt/tree/master/examples)  (work in progress)
-
-## [](https://github.com/ccxt/ccxt/wiki#new-exchanges)New Exchanges
-
--   [Certification](https://github.com/ccxt/ccxt/wiki/Certification)
--   [Requirements](https://github.com/ccxt/ccxt/wiki/Requirements)
-
-## [](https://github.com/ccxt/ccxt/wiki#api-reference)API Reference
-
--   API Reference (under construction right now!)
+-   [General Information](https://github.com/JasonCrank/Slice/wiki/placements#information)
+-   [Custom Placements](https://github.com/JasonCrank/Slice/wiki/placements#custom)
