@@ -20,7 +20,7 @@ _Carrier & Source targeting is not relevant_
 
 # Ads
 
-After creating your campaign you can now create ads for those campaigns.
+After creating your campaign you can now create ads for those campaigns.<br>
 To start, head over to your campaigns list and click on "+ Ad" at the right side.
 
 Choose the type of ad format you want to use:<br>
