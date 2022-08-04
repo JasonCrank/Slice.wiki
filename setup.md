@@ -35,12 +35,7 @@ Changes to this setting will not affect the final ad.<br>
 For Native Ad customization, please contact us.<br>
 
 
-#Targeting
+# Targeting
 
 _- Currently in implementation phase. ETA August/July_
-
-#Tracking
-
-- Conversion tracking: More details here
-
 
