@@ -19,7 +19,7 @@ Welcome to the Slice advertiser wiki!
 -   [Support](https://github.com/JasonCrank/Slice/wiki/support)
 -   [API](https://github.com/JasonCrank/Slice/wiki/api)
 -   [Custom Requests](https://github.com/JasonCrank/Slice/wiki/custom)
--   [Emergency Support](https://github.com/JasonCrank/Slice/wiki/emergencies) _advertisers only_
+-   [Emergency Support](https://github.com/JasonCrank/Slice/wiki/emergencies) _advertiser only_
 
 ## [](https://github.com/JasonCrank/Slice/wiki/ads)Ad Formats
 
