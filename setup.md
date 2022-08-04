@@ -18,4 +18,20 @@ _Carrier & Source targeting is not relevant_
 
 
 # Ads
-eee
+
+After creating your campaign you can now create ads for those campaigns.
+To start, head over to your campaigns list and click on "+ Ad" at the right side.
+
+Choose the type of ad format you want to use:
+![image](https://user-images.githubusercontent.com/13064882/182885033-10e31fc2-e78e-44de-a58d-8c2f13cdf089.png)
+
+Dimensions:
+400x400: Native Ads Format
+728x90: Banner Ads Format
+
+Appearance:
+Changes here will not affect the final ad.
+For Native Ad customization, please contact us.
+
+
+
