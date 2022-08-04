@@ -22,7 +22,7 @@ _Carrier & Source targeting is not relevant_
 After creating your campaign you can now create ads for those campaigns.
 To start, head over to your campaigns list and click on "+ Ad" at the right side.
 
-Choose the type of ad format you want to use:
+Choose the type of ad format you want to use:<br>
 ![image](https://user-images.githubusercontent.com/13064882/182885033-10e31fc2-e78e-44de-a58d-8c2f13cdf089.png)
 
 Dimensions:
