@@ -17,7 +17,6 @@ Welcome to the Slice advertiser wiki!
     -   [Tracking](https://github.com/JasonCrank/Slice/wiki/tracking)
     -   [Approval](https://github.com/JasonCrank/Slice/wiki/setup#approval)
 -   [Payment](https://github.com/JasonCrank/Slice/wiki/payment)
--   [Support](https://github.com/JasonCrank/Slice/wiki/support)
 -   [API](https://github.com/JasonCrank/Slice/wiki/api)
 -   [Custom Requests](https://github.com/JasonCrank/Slice/wiki/custom)
 -   [Emergency Support](https://github.com/JasonCrank/Slice/wiki/emergencies) _advertiser only_
