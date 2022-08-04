@@ -1,4 +1,4 @@
-Welcome to the Slice wiki!
+Welcome to the Slice advertiser wiki!
 
 ## General Links
 
