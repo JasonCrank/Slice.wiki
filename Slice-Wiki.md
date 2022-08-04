@@ -1,6 +1,6 @@
 Welcome to the Slice wiki!
 
-## General Information
+## General Links
 
 -   [Slice](https://addslice.com)
 -   [Slice Creator Support](https://addslice.com/creator)
