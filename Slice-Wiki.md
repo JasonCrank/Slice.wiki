@@ -12,6 +12,7 @@ Welcome to the Slice advertiser wiki!
 -   [About Slice Ads](https://github.com/JasonCrank/Slice/wiki/about)
 -   [Account Setup](https://github.com/JasonCrank/Slice/wiki/signup)
 -   [Campaign Setup](https://github.com/JasonCrank/Slice/wiki/setup)
+    -   [Ad Setup](https://github.com/JasonCrank/Slice/wiki/setup#ads)
     -   [Targeting](https://github.com/JasonCrank/Slice/wiki/setup#targeting)
     -   [Tracking](https://github.com/JasonCrank/Slice/wiki/setup#tracking)
     -   [Approval](https://github.com/JasonCrank/Slice/wiki/setup#approval)
