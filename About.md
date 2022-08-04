@@ -7,8 +7,8 @@ Whenever a Slice ad is displayed in view the user receives a monetary reward (Sl
 Earned Slices can be paid out to Paypal, crypto, and a vast range of giftcards.
 
 ### Why advertise on Slice?
-It has been a proven model that an incentivised audience results in better engagement and connection with partners.<br>
-We invite you to join our public discord and see the overwhelming response to brands joining our network.
+It has been a proven model that an incentivised audience results in better engagement and improven brand perception with partners.<br>
+We invite you to join our public discord and see the overwhelming positive responses to brands advertising on our network.
 
 **With Slice we remove all intermediaries between advertisers and users.<br>**
 **With us you don't have to rely on thousands of websites to target your users. With us, you advertise to them directly.**
