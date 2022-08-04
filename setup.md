@@ -37,7 +37,7 @@ For Native Ad customization, please contact us.<br>
 
 # Targeting
 
-_- Currently in implementation phase. ETA August/July_
+_- Currently in implementation phase. ETA August/October_
 
 
 # Approval
