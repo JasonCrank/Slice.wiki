@@ -26,13 +26,13 @@ To start, head over to your campaigns list and click on "+ Ad" at the right side
 Choose the type of ad format you want to use:<br>
 ![image](https://user-images.githubusercontent.com/13064882/182885033-10e31fc2-e78e-44de-a58d-8c2f13cdf089.png)
 
-Dimensions:
-400x400: Native Ads Format
-728x90: Banner Ads Format
+Dimensions:<br>
+400x400: Native Ads Format<br>
+728x90: Banner Ads Format<br>
 
-Appearance:
-Changes here will not affect the final ad.
-For Native Ad customization, please contact us.
+Appearance:<br>
+Changes here will not affect the final ad.<br>
+For Native Ad customization, please contact us.<br>
 
 
 
