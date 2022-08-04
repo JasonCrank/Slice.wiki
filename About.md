@@ -11,4 +11,6 @@ It has been a proven model that an incentivised audience results in better engag
 We invite you to join our public discord and see the overwhelming positive responses to brands advertising on our network.
 
 **With Slice we remove all intermediaries between advertisers and users.<br>**
-**With us you don't have to rely on thousands of websites to target your users. With us, you advertise to them directly.**
+**Stop relying on thousands of websites to target your users. With Slice, advertise to them directly.**
+
+### bottom text
