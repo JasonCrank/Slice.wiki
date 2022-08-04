@@ -31,7 +31,7 @@ Dimensions:<br>
 728x90: Banner Ads Format<br>
 
 Appearance:<br>
-Changes here will not affect the final ad.<br>
+Changes to this setting will not affect the final ad.<br>
 For Native Ad customization, please contact us.<br>
 
 
