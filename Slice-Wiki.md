@@ -3,8 +3,8 @@ Welcome to the Slice advertiser wiki!
 ## General Links
 
 -   [Slice](https://addslice.com)
--   [Slice Creator Support](https://addslice.com/creator)
 -   [Slice Advertise](https://addslice.com/advertise)
+-   [Slice Creator Support](https://addslice.com/creator)
 
 ## [](https://github.com/JasonCrank/Slice/wiki/#how-to-advertise-on-slice)How To Advertise on Slice
 
