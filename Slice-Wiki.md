@@ -9,14 +9,16 @@ Welcome to the Slice wiki!
 
 ## [](https://github.com/JasonCrank/Slice/wiki/#how-to-advertise-on-slice)How To Advertise on Slice
 
--   [Install](https://github.com/ccxt/ccxt/wiki/Install)
-    -   [Node.js](https://github.com/ccxt/ccxt/wiki/Install#nodejs)
-    -   [Python](https://github.com/ccxt/ccxt/wiki/Install#python)
-    -   [PHP](https://github.com/ccxt/ccxt/wiki/Install#php)
-    -   [Web Browsers](https://github.com/ccxt/ccxt/wiki/Install#web-browsers)
-    -   [Docker](https://github.com/ccxt/ccxt/wiki/Install#docker)
-    -   [Proxy](https://github.com/ccxt/ccxt/wiki/Install#proxy)
-    -   [CORS (Access-Control-Allow-Origin)](https://github.com/ccxt/ccxt/wiki/Install#cors-access-control-allow-origin)
+-   [About Slice Ads](https://github.com/JasonCrank/Slice/wiki/about)
+-   [Account Setup](https://github.com/JasonCrank/Slice/wiki/signup)
+-   [Campaign Setup](https://github.com/JasonCrank/Slice/wiki/setup)
+    -   [Targeting](https://github.com/JasonCrank/Slice/wiki/setup#targeting)
+    -   [Tracking](https://github.com/JasonCrank/Slice/wiki/setup#tracking)
+    -   [Approval](https://github.com/JasonCrank/Slice/wiki/setup#approval)
+-   [Payment](https://github.com/JasonCrank/Slice/wiki/payment)
+-   [Support](https://github.com/JasonCrank/Slice/wiki/support)
+-   [API](https://github.com/JasonCrank/Slice/wiki/api)
+-   [Custom Requests](https://github.com/JasonCrank/Slice/wiki/custom)
 
 ## [](https://github.com/ccxt/ccxt/wiki#how-to-use)How To Use
 
