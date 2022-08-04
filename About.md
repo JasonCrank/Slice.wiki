@@ -1,7 +1,7 @@
 ## Slice - Advertise everywhere.
 
 ### What is Slice?
-Slice is a browser extension, giving the user the possibility to fully monetize their browser.<br>
+Slice is a browser extension, that gives every PC user the possibility to fully monetize their browser.<br>
 As a user browses the internet, Slice will display curated non-intrusive ads, matching their interest.<br>
 Whenever a Slice ad is displayed in view the user receives a monetary reward (Slices).<br>
 Earned Slices can be paid out to Paypal, crypto, and a vast range of giftcards.
