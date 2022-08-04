@@ -15,3 +15,7 @@ For campaign setup, click on "create" and fill out the creation form accordingly
 - Device targeting: Target specific OS's, browsers, brands, languages
 
 _Carrier & Source targeting is not relevant_
+
+
+# Ads
+eee
