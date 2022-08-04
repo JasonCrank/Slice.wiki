@@ -41,6 +41,6 @@ _- Currently in implementation phase. ETA August/July_
 
 
 # Approval
-Each Campaign / Ad goes through a quick manual approval, where we verify the quality of the ad and your campaign.
-During 8am - 10pm CET, ads should get approved within an hour. 
-Feel free to write us on discord in our advertiser area, to check up on your campaign status.
+Each Campaign / Ad goes through a quick manual approval, where we verify the quality of the ad and your campaign.<br>
+During 8am - 10pm CET, ads should get approved within an hour. <br>
+Feel free to write us on discord in our advertiser area, to check up on your campaign status.<br>
