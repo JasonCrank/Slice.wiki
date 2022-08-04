@@ -27,7 +27,7 @@ Welcome to the Slice advertiser wiki!
 -   [Native](https://github.com/JasonCrank/Slice/wiki/ads#native)
 -   [Push](https://github.com/JasonCrank/Slice/wiki/ads#push)
 
-## [](https://github.com/JasonCrank/Slice/wiki/placements)Placements
+## [](https://github.com/JasonCrank/Slice/wiki/placements)Placements // Coming soon
 
 -   [General Information](https://github.com/JasonCrank/Slice/wiki/placements#information)
 -   [Custom Placements](https://github.com/JasonCrank/Slice/wiki/placements#custom)
