@@ -6,8 +6,8 @@ For campaign setup, click on "create" and fill out the creation form accordingly
 
 
 
-**
-- Category: We are currently implementing user targeting, for now please select uncategorized or contact us directly.**
+
+- **Category: We are currently implementing user targeting, for now please select uncategorized or contact us directly.**
 - Pricing: Fixed to the placement you want to run
 - Schedule: The Days / Hours you want your campaign to run
 - Limits: Impression / Click limits per day / total
