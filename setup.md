@@ -27,7 +27,7 @@ Choose the type of ad format you want to use:<br>
 ![image](https://user-images.githubusercontent.com/13064882/182885033-10e31fc2-e78e-44de-a58d-8c2f13cdf089.png)
 
 Dimensions:<br>
-400x400: Native Ads Format<br>
+400x150: Native Ads Format<br>
 728x90: Banner Ads Format<br>
 
 Appearance:<br>
