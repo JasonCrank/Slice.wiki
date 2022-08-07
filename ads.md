@@ -11,7 +11,7 @@ Placement:
 
 
 ## Native
-Dimensions: 400x400
+Dimensions: 400x150
 
 Placement:
 ![image](https://user-images.githubusercontent.com/13064882/183247097-d33aa553-792c-4789-ad70-972f3946aa08.png)
